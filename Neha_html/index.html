@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML & CSS Mastery - Interactive Learning Platform</title>
+    <meta name="description" content="Master HTML and CSS with interactive examples, comprehensive tutorials, and hands-on demonstrations of web development fundamentals.">
+    <meta name="author" content="HTML CSS Learning Hub">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="HTML & CSS Mastery - Interactive Learning Platform">
+    <meta property="og:description" content="Master HTML and CSS with interactive examples and comprehensive tutorials">
+    <meta property="og:type" content="website">
+    
+    <!-- Link to external CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header with Semantic HTML -->
+    <header class="site-header">
+        <nav class="container">
+            <h1 class="logo">HTML & CSS Mastery</h1>
+            <ul class="nav-menu">
+                <li><a href="#basics">Basics</a></li>
+                <li><a href="#layout">Layout</a></li>
+                <li><a href="#forms">Forms</a></li>
+                <li><a href="#advanced">Advanced</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container">
+                <h2 class="hero-title">
+                    Master Web Development<br>
+                    <span class="gradient-text">with HTML & CSS</span>
+                </h2>
+                <p class="hero-subtitle">
+                    Learn by doing with <strong>interactive examples</strong>, <em>comprehensive tutorials</em>, 
+                    and hands-on demonstrations of every HTML and CSS concept.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#basics" class="btn btn-primary">Start Learning</a>
+                    <a href="mailto:learn@htmlcss.dev" class="btn btn-secondary">Contact Us</a>
+                    <a href="tel:+1234567890" class="btn btn-accent">Call: +1 (234) 567-890</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- HTML Basics Section -->
+        <section id="basics" class="section-light">
+            <div class="container">
+                <article class="content-wrapper">
+                    <h2 class="section-title">HTML Structure & Text Elements</h2>
+                    
+                    <!-- Text Formatting -->
+                    <div class="card">
+                        <h3>Text Formatting Examples</h3>
+                        <p class="large-text">
+                            This is a <strong>bold text</strong> using the strong tag for emphasis.
+                        </p>
+                        <p class="large-text">
+                            This is an <em>italic text</em> using the em tag for emphasis.
+                        </p>
+                        <p class="large-text">
+                            You can combine them: <strong><em>bold and italic together</em></strong>.<br>
+                            Line breaks allow you to split text across multiple lines.
+                        </p>
+                    </div>
+
+                    <!-- Lists -->
+                    <div class="grid-2">
+                        <div class="card card-primary">
+                            <h3>Unordered List</h3>
+                            <ul class="styled-list">
+                                <li>HTML Fundamentals</li>
+                                <li>CSS Styling
+                                    <ul class="nested-list">
+                                        <li>Box Model</li>
+                                        <li>Flexbox</li>
+                                        <li>Grid Layout</li>
+                                    </ul>
+                                </li>
+                                <li>Responsive Design</li>
+                                <li>Web Accessibility</li>
+                            </ul>
+                        </div>
+
+                        <div class="card card-accent">
+                            <h3>Ordered List</h3>
+                            <ol class="styled-list">
+                                <li>Learn HTML basics</li>
+                                <li>Study CSS fundamentals
+                                    <ol class="nested-list">
+                                        <li>Selectors</li>
+                                        <li>Properties</li>
+                                        <li>Values</li>
+                                    </ol>
+                                </li>
+                                <li>Practice with projects</li>
+                                <li>Build portfolio</li>
+                            </ol>
+                        </div>
+                    </div>
+
+                    <!-- Links Section -->
+                    <div class="card card-gradient">
+                        <h3>Different Types of Links</h3>
+                        <div class="grid-2">
+                            <a href="#basics" class="link-card">
+                                <strong class="link-title">Internal Link</strong>
+                                <p class="link-desc">Navigate within page</p>
+                            </a>
+                            <a href="https://developer.mozilla.org" target="_blank" rel="noopener noreferrer" class="link-card">
+                                <strong class="link-title">External Link ↗</strong>
+                                <p class="link-desc">Opens in new tab</p>
+                            </a>
+                            <a href="mailto:hello@example.com" class="link-card">
+                                <strong class="link-title">Email Link ✉</strong>
+                                <p class="link-desc">Opens email client</p>
+                            </a>
+                            <a href="tel:+1234567890" class="link-card">
+                                <strong class="link-title">Phone Link ☎</strong>
+                                <p class="link-desc">Initiates phone call</p>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Table Section -->
+        <section class="section-dark">
+            <div class="container">
+                <h2 class="section-title center">HTML Tables</h2>
+                <div class="table-wrapper">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>HTML Tag</th>
+                                <th>Description</th>
+                                <th>Example Use</th>
+                                <th>Difficulty</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="code-cell">&lt;div&gt;</td>
+                                <td>Container element</td>
+                                <td>Layout structure</td>
+                                <td class="center"><span class="badge badge-easy">Easy</span></td>
+                            </tr>
+                            <tr>
+                                <td class="code-cell">&lt;table&gt;</td>
+                                <td>Tabular data</td>
+                                <td>Data presentation</td>
+                                <td class="center"><span class="badge badge-medium">Medium</span></td>
+                            </tr>
+                            <tr>
+                                <td class="code-cell" rowspan="2">&lt;form&gt;</td>
+                                <td>User input collection</td>
+                                <td>Contact forms</td>
+                                <td class="center" rowspan="2"><span class="badge badge-advanced">Advanced</span></td>
+                            </tr>
+                            <tr>
+                                <td colspan="2">Includes various input types, validation, and submission handling</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Forms Section -->
+        <section id="forms" class="section-light">
+            <div class="container">
+                <h2 class="section-title center">HTML Forms</h2>
+                <div class="form-container">
+                    <form class="demo-form" action="#" method="post">
+                        
+                        <!-- Text Input -->
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+                        </div>
+
+                        <!-- Email Input -->
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" placeholder="your.email@example.com" required>
+                        </div>
+
+                        <!-- Phone Input -->
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" placeholder="+1 (234) 567-8900">
+                        </div>
+
+                        <!-- Dropdown/Select -->
+                        <div class="form-group">
+                            <label for="experience">Experience Level</label>
+                            <select id="experience" name="experience">
+                                <option value="beginner">Beginner</option>
+                                <option value="intermediate">Intermediate</option>
+                                <option value="advanced">Advanced</option>
+                                <option value="expert">Expert</option>
+                            </select>
+                        </div>
+
+                        <!-- Radio Buttons -->
+                        <div class="form-group">
+                            <label>Preferred Learning Method</label>
+                            <div class="radio-group">
+                                <label class="radio-label">
+                                    <input type="radio" name="learning" value="video" checked>
+                                    <span>Video Tutorials</span>
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="learning" value="text">
+                                    <span>Written Articles</span>
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" name="learning" value="interactive">
+                                    <span>Interactive Coding</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Checkboxes -->
+                        <div class="form-group">
+                            <label>Topics of Interest</label>
+                            <div class="checkbox-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="interests" value="html">
+                                    <span>HTML</span>
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="interests" value="css">
+                                    <span>CSS</span>
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="interests" value="javascript">
+                                    <span>JavaScript</span>
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="interests" value="responsive">
+                                    <span>Responsive Design</span>
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="interests" value="accessibility">
+                                    <span>Accessibility</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Textarea -->
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="4" placeholder="Tell us about your learning goals..."></textarea>
+                        </div>
+
+                        <!-- Newsletter Checkbox -->
+                        <label class="checkbox-label newsletter">
+                            <input type="checkbox" name="newsletter">
+                            <span>Subscribe to our newsletter for weekly tips and tutorials</span>
+                        </label>
+
+                        <!-- Submit Button -->
+                        <button type="submit" class="btn btn-primary btn-full">Submit Form</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Layout Section - Flexbox & Grid -->
+        <section id="layout" class="section-dark">
+            <div class="container">
+                <h2 class="section-title center">CSS Layout Systems</h2>
+                
+                <!-- Flexbox Example -->
+                <div class="layout-demo">
+                    <h3 class="center">Flexbox Layout</h3>
+                    <div class="flex-container">
+                        <div class="flex-box box-primary">
+                            <h4>Flexible Box 1</h4>
+                            <p>This layout uses CSS Flexbox for responsive alignment and spacing.</p>
+                        </div>
+                        <div class="flex-box box-secondary">
+                            <h4>Flexible Box 2</h4>
+                            <p>Items automatically adjust to available space.</p>
+                        </div>
+                        <div class="flex-box box-accent">
+                            <h4>Flexible Box 3</h4>
+                            <p>Perfect for navigation bars and card layouts.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Grid Example -->
+                <div class="layout-demo">
+                    <h3 class="center">CSS Grid Layout</h3>
+                    <div class="grid-container">
+                        <div class="grid-item">
+                            <div class="grid-number">1</div>
+                            <h4>Grid Item 1</h4>
+                            <p>CSS Grid enables powerful 2D layouts with precise control.</p>
+                        </div>
+                        <div class="grid-item">
+                            <div class="grid-number">2</div>
+                            <h4>Grid Item 2</h4>
+                            <p>CSS Grid enables powerful 2D layouts with precise control.</p>
+                        </div>
+                        <div class="grid-item">
+                            <div class="grid-number">3</div>
+                            <h4>Grid Item 3</h4>
+                            <p>CSS Grid enables powerful 2D layouts with precise control.</p>
+                        </div>
+                        <div class="grid-item">
+                            <div class="grid-number">4</div>
+                            <h4>Grid Item 4</h4>
+                            <p>CSS Grid enables powerful 2D layouts with precise control.</p>
+                        </div>
+                        <div class="grid-item">
+                            <div class="grid-number">5</div>
+                            <h4>Grid Item 5</h4>
+                            <p>CSS Grid enables powerful 2D layouts with precise control.</p>
+                        </div>
+                        <div class="grid-item">
+                            <div class="grid-number">6</div>
+                            <h4>Grid Item 6</h4>
+                            <p>CSS Grid enables powerful 2D layouts with precise control.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Box Model Visualization -->
+        <section class="section-light">
+            <div class="container">
+                <h2 class="section-title center">CSS Box Model</h2>
+                <div class="box-model-container">
+                    <div class="box-margin">
+                        <div class="box-border">
+                            <div class="box-padding">
+                                <div class="box-content">
+                                    Content
+                                </div>
+                                <p class="box-label">Padding Area</p>
+                            </div>
+                            <p class="box-label">Border Area</p>
+                        </div>
+                        <p class="box-label">Margin Area</p>
+                    </div>
+                </div>
+                <div class="box-model-legend">
+                    <div class="legend-item">
+                        <div class="legend-color legend-content"></div>
+                        <div>
+                            <strong>Content</strong>
+                            <p>The actual content</p>
+                        </div>
+                    </div>
+                    <div class="legend-item">
+                        <div class="legend-color legend-padding"></div>
+                        <div>
+                            <strong>Padding</strong>
+                            <p>Space inside border</p>
+                        </div>
+                    </div>
+                    <div class="legend-item">
+                        <div class="legend-color legend-border"></div>
+                        <div>
+                            <strong>Border</strong>
+                            <p>Surrounds padding</p>
+                        </div>
+                    </div>
+                    <div class="legend-item">
+                        <div class="legend-color legend-margin"></div>
+                        <div>
+                            <strong>Margin</strong>
+                            <p>Space outside border</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Advanced CSS Section -->
+        <section id="advanced" class="section-dark">
+            <div class="container">
+                <h2 class="section-title center">Advanced CSS Features</h2>
+                
+                <div class="grid-2">
+                    <!-- Hover Effects -->
+                    <div class="card">
+                        <h3>Hover Effects</h3>
+                        <div class="hover-demo">
+                            <button class="btn btn-primary hover-scale">Hover to Scale</button>
+                            <button class="btn btn-secondary hover-lift">Hover to Lift</button>
+                            <button class="btn btn-accent hover-ring">Hover for Ring</button>
+                        </div>
+                    </div>
+
+                    <!-- Animations -->
+                    <div class="card">
+                        <h3>CSS Animations</h3>
+                        <div class="animation-demo">
+                            <div class="animated-box fade-in">
+                                <p>Fade In Animation</p>
+                            </div>
+                            <div class="animated-box slide-in">
+                                <p>Slide In Animation</p>
+                            </div>
+                            <div class="animated-box">
+                                <p class="bounce">Bounce Animation</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Positioning -->
+                    <div class="card">
+                        <h3>CSS Positioning</h3>
+                        <div class="positioning-demo">
+                            <div class="positioned-item pos-top-left">Absolute</div>
+                            <div class="positioned-item pos-top-right">Top Right</div>
+                            <div class="positioned-item pos-bottom-left">Bottom Left</div>
+                            <div class="positioned-item pos-bottom-right">Bottom Right</div>
+                            <div class="positioned-item pos-center">Centered</div>
+                        </div>
+                    </div>
+
+                    <!-- Responsive Design -->
+                    <div class="card">
+                        <h3>Responsive Design</h3>
+                        <div class="responsive-demo">
+                            <div class="responsive-grid">
+                                <div class="responsive-item">Mobile</div>
+                                <div class="responsive-item">Tablet</div>
+                                <div class="responsive-item">Desktop</div>
+                            </div>
+                            <p class="responsive-text">
+                                This layout adapts to different screen sizes using media queries and responsive units.
+                            </p>
+                            <div class="code-block">
+                                <code>@media (min-width: 768px) { ... }</code>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <h4>HTML & CSS Mastery</h4>
+                    <p>Learn web development fundamentals with interactive examples and comprehensive tutorials.</p>
+                </div>
+                <div class="footer-column">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#basics">HTML Basics</a></li>
+                        <li><a href="#forms">Forms</a></li>
+                        <li><a href="#layout">Layouts</a></li>
+                        <li><a href="#advanced">Advanced CSS</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Contact</h4>
+                    <ul class="footer-links">
+                        <li><a href="mailto:learn@htmlcss.dev">learn@htmlcss.dev</a></li>
+                        <li><a href="tel:+1234567890">+1 (234) 567-890</a></li>
+                        <li>123 Web Dev Street, Code City</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 HTML & CSS Mastery. Built with modern web standards.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
